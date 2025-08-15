@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./images/party-celebration.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.countainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color:rgba(190, 186, 186, 0.026);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    height: 300px;
+    width: 600px;
+    align-items: center;
+    border-radius: 20px;
+    border: 2px solid #000;
+
+}
+.countainer h1{
+    color: #fff;
+    margin-bottom: 50px;
+    font-size: 50px;
+}
+
+.countNumbers{
+    display: flex;
+    gap: 30px;
+
+}
+
+
+.hours,.minutes,.seconds,.days{
+    background: #1080c2;
+    padding: 20px;
+    border-radius: 10px;
+   
+}
+
+.hCount,.dCount,.mCount,.sCount{
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.hTitle,.dTitle,.mTitle,.sTitle{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
